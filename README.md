@@ -1,6 +1,6 @@
 # Spring Security Setup – Spring Boot
-## Name: Dharunyadevi S
-## Register Number: 212223220018
+## Name: Hemanth A
+## Register Number: 212223220035
 ## Project Overview
 
 This project demonstrates the basic implementation of Spring Security in a Spring Boot application. It covers default authentication, login functionality, endpoint protection, and basic security configuration.
